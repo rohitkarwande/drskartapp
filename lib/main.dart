@@ -1,4 +1,4 @@
-himport 'package:drskart/buyer_dashboard/buyer_watchlist_screen.dart';
+import 'package:drskart/buyer_dashboard/buyer_watchlist_screen.dart';
 import 'package:drskart/buyer_dashboard/my_orders_screen.dart';
 import 'package:drskart/buyer_dashboard/my_reviews_screen.dart';
 import 'package:drskart/buyer_dashboard/my_rfq_requests_screen.dart';
